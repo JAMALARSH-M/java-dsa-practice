@@ -1,0 +1,48 @@
+import java.util.Scanner;
+
+public class Main {  
+    static int max(int N,int[] A){
+        int max=Integer.MIN_VALUE;
+        
+        for(int i=0;i<N;i++){
+            if(A[i]>max){
+                
+                max=A[i];
+            }
+        }return max;
+    }
+    
+    static int semax(int N,int[] A){
+        int max=Integer.MIN_VALUE;
+        int semax=Integer.MIN_VALUE;
+        for(int i=0;i<N;i++){
+            if(A[i]>max){
+                semax=max;
+                max=A[i];
+            }
+            else if (semax<A[i] && A[i]<max){
+                semax=A[i];
+            }
+        }return semax;
+         
+    }
+    static int add(int a, int b){
+        return a+b;
+    }
+    
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        int T = scanner.nextInt();
+
+        while (T-- > 0) {
+            int N = scanner.nextInt();
+            int[] A = new int[N];
+
+            for (int i = 0; i < N; i++) {
+                A[i] = scanner.nextInt();
+            }
+           int res=add(max(N,A),semax(N,A));
+           System.out.println(res);
+        }
+    }
+}
