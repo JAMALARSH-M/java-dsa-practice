@@ -1,0 +1,72 @@
+
+import java.util.*;
+
+class Codechef {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt();
+        sc.nextLine();
+
+        while(T-- > 0) {
+
+            String s = sc.nextLine();
+            String result = "";
+
+            int i = 0;
+
+            while(i < s.length()) {
+
+                int start = i;
+                boolean allUpper = true;
+
+                // Find the end of the word
+                while(i < s.length() && s.charAt(i) != ' ') {
+
+                    char ch = s.charAt(i);
+
+                    if(ch >= 'a' && ch <= 'z') {
+                        allUpper = false;
+                    }
+
+                    i++;
+                }
+
+                // Process the word
+                for(int j = start; j < i; j++) {
+
+                    char ch = s.charAt(j);
+
+                    if(allUpper) {
+                        result = result + ch;
+                    }
+                    else if(j == start) {
+
+                        if(ch >= 'a' && ch <= 'z') {
+                            ch = (char)(ch - 32);
+                        }
+
+                        result = result + ch;
+                    }
+                    else {
+
+                        if(ch >= 'A' && ch <= 'Z') {
+                            ch = (char)(ch + 32);
+                        }
+
+                        result = result + ch;
+                    }
+                }
+
+                // Add space between words
+                if(i < s.length()) {
+                    result = result + ' ';
+                    i++;
+                }
+            }
+
+            System.out.println(result);
+        }
+    }
+}
