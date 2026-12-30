@@ -1,0 +1,16 @@
+package practice1;
+
+public class car extends vechile{
+	int seatingcapacity;
+	car(String type,String fueltype,int model,int seatingcapacity){
+		super(type,fueltype,model);
+		this.seatingcapacity=seatingcapacity;
+	}
+	void cardisplay() {
+		super.display();
+		System.out.println("seatingCap:"+seatingcapacity);
+		
+		
+	}
+
+}
