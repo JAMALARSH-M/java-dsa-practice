@@ -1,0 +1,17 @@
+package practice1;
+
+public class bike extends vechile {
+	int  enginetype;
+	String biketype;
+	bike(String type,String fueltype,int model,int enginetype,String biketype){
+		super(type,fueltype,model);
+		this.enginetype=enginetype;
+		this.biketype=biketype;
+	}
+	void bikedetailsdisplay() {
+		super.display();
+		System.out.println("engineType:"+enginetype);
+		System.out.println("biketype:"+biketype);
+	}
+
+}
