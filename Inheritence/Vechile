@@ -1,0 +1,17 @@
+package practice1;
+
+public class vechile {
+	String type;
+	String fueltype;
+	int model;
+	 
+	vechile(String type,String fueltype,int model){
+		this.type=type;
+		this.fueltype=fueltype;
+		this.model=model;
+	}
+	void display() {
+		System.out.println("vechileType:"+type+ " fueltype : "+fueltype+" Year "+model);
+	}
+
+}
