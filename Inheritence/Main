@@ -1,0 +1,16 @@
+package practice1;
+
+public class Main {
+	public static void main(String[] args) {
+		car c1=new car("four wheeler","desel",2020,7);
+		car c2=new car("four wheeler","petrol",2021,6);
+		bike b1=new bike("two wheeler","petrol",2025,2,"racemodel");
+		bike b2=new bike("two wheeler","petrol",2026,2,"dailyuse");
+		c1.cardisplay();
+		c2.cardisplay();
+		b1.bikedetailsdisplay();
+		b2.bikedetailsdisplay();
+		
+	}
+
+}
